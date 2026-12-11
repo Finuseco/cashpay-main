@@ -16,9 +16,12 @@
             noResults: 'Aucune publication ne correspond à votre recherche.', latestEmpty: 'Nos prochaines publications seront à retrouver ici.',
             error: 'Les publications ne sont pas disponibles pour le moment. Réessayez dans un instant.', retry: 'Réessayer',
             latestError: 'La dernière publication est momentanément indisponible. Retrouvez nos articles sur leur page dédiée.',
+            'badge.news': 'Actualité',
+            'news.ci.title': 'CashPay All est désormais accessible en Côte d’Ivoire', 'news.ci.excerpt': 'Ouverture de compte, dépôts, retraits et transferts internationaux entre la RDC, la Côte d’Ivoire et le Cameroun.',
+            'news.cm.title': 'CashPay All est désormais accessible au Cameroun', 'news.cm.excerpt': 'Envoyez et recevez de l’argent entre le Cameroun, la Côte d’Ivoire et la RDC avec un compte CashPay All.',
             read: 'Lire la suite', guideRead: 'Consulter le guide', guide: 'Guide de service',
-            guideEyebrow: 'DÉCOUVRIR NOS SERVICES', guideTitle: 'Guides du financement et du commerce',
-            guideDescription: 'Des repères sur nos solutions pour les entreprises, à consulter à tout moment.',
+            guideEyebrow: 'DÉCOUVRIR NOS SERVICES', guideTitle: 'Actualités et guides',
+            guideDescription: 'Les nouveautés de CashPay All et des repères sur nos solutions, à consulter à tout moment.',
             'guide.pme.title': 'Financement des PME', 'guide.pme.excerpt': 'Découvrez notre accompagnement des petites et moyennes entreprises et le remboursement automatisé.',
             'guide.delivery.title': 'Livraisons et paiements en ligne', 'guide.delivery.excerpt': 'Paiements, commandes et livraison : découvrez les solutions de notre réseau de commerce.',
             'guide.startup.title': 'Financement des startups', 'guide.startup.excerpt': 'Découvrez le financement des jeunes entreprises et comment présenter votre projet.',
@@ -37,9 +40,12 @@
             empty: 'There are no publications yet. Explore our guides below.', noResults: 'No publications match your search.',
             latestEmpty: 'Our next publications will appear here.', error: 'Publications are currently unavailable. Please try again shortly.', retry: 'Try again',
             latestError: 'The latest publication is currently unavailable. Visit the articles page to explore our publications.',
+            'badge.news': 'News',
+            'news.ci.title': 'CashPay All is now available in Côte d’Ivoire', 'news.ci.excerpt': 'Account opening, deposits, withdrawals and international transfers between the DRC, Côte d’Ivoire and Cameroon.',
+            'news.cm.title': 'CashPay All is now available in Cameroon', 'news.cm.excerpt': 'Send and receive money between Cameroon, Côte d’Ivoire and the DRC with a CashPay All account.',
             read: 'Read more', guideRead: 'Read the guide', guide: 'Service guide',
-            guideEyebrow: 'EXPLORE OUR SERVICES', guideTitle: 'Financing & business guides',
-            guideDescription: 'Learn about our solutions for businesses, available to read at any time.',
+            guideEyebrow: 'EXPLORE OUR SERVICES', guideTitle: 'News & guides',
+            guideDescription: 'The latest from CashPay All and guides to our solutions, available to read at any time.',
             'guide.pme.title': 'SME financing', 'guide.pme.excerpt': 'Explore our support for small and medium businesses and automated repayments.',
             'guide.delivery.title': 'Online deliveries & payments', 'guide.delivery.excerpt': 'Payments, orders and delivery: discover the solutions in our business network.',
             'guide.startup.title': 'Startup financing', 'guide.startup.excerpt': 'Discover financing for young businesses and how to submit your project.',
@@ -162,10 +168,10 @@
             image.addEventListener('error', () => image.remove(), { once: true }); anchor.appendChild(image);
         }
         const content = element('div', 'publication-card-content');
-        content.appendChild(guide ? translated('span', 'guide', 'publication-badge') : metadata(article));
+        content.appendChild(guide ? translated('span', article.badgeKey || 'guide', 'publication-badge') : metadata(article));
         content.appendChild(guide ? translated('h3', article.titleKey) : element('h3', '', article.title || 'CashPay All'));
         if (article.excerpt || guide) content.appendChild(guide ? translated('p', article.excerptKey) : element('p', '', article.excerpt));
-        content.appendChild(translated('span', guide ? 'guideRead' : 'read', 'publication-card-link'));
+        content.appendChild(translated('span', guide ? (article.readKey || 'guideRead') : 'read', 'publication-card-link'));
         anchor.appendChild(content); return anchor;
     }
     function feedback(node, key, retry) {
@@ -201,6 +207,8 @@
     function guides() {
         const container = document.querySelector('[data-publication-guides]'); if (!container) return;
         [
+            { href: 'cashpay-cote-d-ivoire.html', coverUrl: 'public/images/articles/cashpay-cote-ivoire-bienvenue.webp', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.ci.title', excerptKey: 'news.ci.excerpt' },
+            { href: 'cashpay-cameroun.html', coverUrl: 'public/images/articles/cashpay-cameroun-envoie-moi.webp', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.cm.title', excerptKey: 'news.cm.excerpt' },
             { href: 'financement-pme.html', coverUrl: 'public/images/commerce.webp', titleKey: 'guide.pme.title', excerptKey: 'guide.pme.excerpt' },
             { href: 'livraison-paiement.html', coverUrl: 'public/images/livraison.webp', titleKey: 'guide.delivery.title', excerptKey: 'guide.delivery.excerpt' },
             { href: 'financement-startups.html', coverUrl: 'public/images/startup.webp', titleKey: 'guide.startup.title', excerptKey: 'guide.startup.excerpt' }
