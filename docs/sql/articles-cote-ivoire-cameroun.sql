@@ -34,7 +34,6 @@ VALUES ('cashpay-all-cameroun-transferts-internationaux','CashPay All : les serv
 <h2>Des transferts internationaux entre trois pays africains</h2>
 <p>L’interconnexion entre la RDC, la Côte d’Ivoire et le Cameroun permet de réaliser des transferts internationaux plus simplement : une famille, un commerçant ou un entrepreneur peut recevoir de l’argent depuis l’un de ces pays et en envoyer vers un autre.</p>
 <p>Depuis Douala, Yaoundé, Abidjan ou Kinshasa, CashPay All donne accès à un environnement financier numérique commun, avec des fonctionnalités adaptées aux opérations nationales et internationales disponibles.</p>
-<figure><img src="https://cashpay-all.com/public/images/articles/cashpay-cameroun-envoie-moi.webp" alt="Une jeune Camerounaise tenant le drapeau du Cameroun à côté de l’application CashPay All"><figcaption>Envoie-moi depuis le Cameroun.</figcaption></figure>
 <h2>Ouverture de compte, dépôts et retraits</h2>
 <p>Tout commence par une inscription sur la plateforme. Chaque utilisateur peut créer son compte et accéder à son espace personnel pour gérer ses opérations financières.</p>
 <p>Les fonctionnalités disponibles comprennent notamment :</p>
