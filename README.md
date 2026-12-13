@@ -40,7 +40,7 @@ Chaque texte porte `data-i18n="clé"`. Changer le français dans le HTML, l'angl
 ## Images
 - `public/images/` : logos et visuels. `logo1.png` (bleu) pour l'en-tête, `logo.png` (blanc) pour le pied de page et les cartes.
 - Photos de la direction (optionnelles) : `public/images/team/patrick-lubanda.jpg` et `public/images/team/gary-zita.jpg`. Sans photo, les initiales s'affichent.
-- `public/downloads/WalletBest.apk` : APK Android statique (lien stable, remplacer le fichier à chaque mise à jour), Wallet Best 13.3. SHA-256 : `c72a3d63a3a581e8bcd9cd9c9e4728a475fb6c66fab6432330823e617d71f169`.
+- `public/downloads/WalletBest.apk` : APK Android statique (lien stable, remplacer le fichier à chaque mise à jour), Wallet Best 13.4. SHA-256 : `bedf2d52c130a8e260808099514fa0b38ae59a095b47dcedd06f72b912ec8869`.
 - `public/downloads/wim.exe` : fichier Windows à placer sur le serveur.
 
 ## Liens
