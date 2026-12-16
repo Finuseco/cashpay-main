@@ -187,6 +187,40 @@
             </div>
         </section>
 
+        <section class="section wm-sec" id="reseau">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <span class="tag" data-i18n="wm.tag">RÉSEAU MONDIAL</span>
+                    <h2 data-i18n="wm.title">Votre argent <span class="highlight">sans frontières</span></h2>
+                    <p data-i18n="wm.sub">Au service de la liberté financière, dans 95 pays et 5 continents.</p>
+                </div>
+                <div class="wm-stats" data-reveal>
+                    <div><b data-wm-total>95</b><span data-i18n="wm.s1">pays</span></div>
+                    <div><b>5</b><span data-i18n="wm.s2">continents</span></div>
+                    <div><b>142</b><span data-i18n="wm.s3">devises nationales</span></div>
+                    <div><b>3</b><span data-i18n="wm.s4">devises par compte</span></div>
+                </div>
+                <div class="wm-map" id="worldmap" data-reveal></div>
+                <p class="wm-hint" data-i18n="wm.hint">Touchez ou survolez un pays pour voir ses devises.</p>
+                <div class="wm-how" data-reveal>
+                    <article><i class="fa-solid fa-network-wired" aria-hidden="true"></i><h3 data-i18n="wm.c1.t">Un réseau indépendant</h3><p data-i18n="wm.c1.d">CashPay est un réseau financier indépendant, conçu pour relier les pays entre eux et faire circuler votre argent sans frontières.</p></article>
+                    <article><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i><h3 data-i18n="wm.c2.t">Fidèle aux normes de chaque pays</h3><p data-i18n="wm.c2.d">Le réseau suit la logique et les normes de chaque pays et respecte son économie. CashPay ne fonctionne jamais en dehors du cadre local.</p></article>
+                    <article><i class="fa-solid fa-stamp" aria-hidden="true"></i><h3 data-i18n="wm.c3.t">Une autorisation locale par pays</h3><p data-i18n="wm.c3.d">Dans chacun des 95 pays, CashPay répond à l’autorisation locale correspondante, sur le plan international.</p></article>
+                    <article><i class="fa-solid fa-coins" aria-hidden="true"></i><h3 data-i18n="wm.c4.t">142 devises, pas 95</h3><p data-i18n="wm.c4.d">Chaque pays a sa devise nationale, en plus du dollar (USD) et de l’euro (EUR). Le nombre de devises n’est pas celui des pays : certaines sont partagées par plusieurs pays (euro, franc CFA). Au total, CashPay couvre 142 devises nationales.</p></article>
+                </div>
+                <div class="wm-steps" data-reveal>
+                    <h3 data-i18n="wm.how">Comment ça marche</h3>
+                    <ol>
+                        <li><b>1</b><span data-i18n="wm.st1">Vous envoyez dans votre devise, depuis votre pays.</span></li>
+                        <li><b>2</b><span data-i18n="wm.st2">CashPay convertit au taux du marché, en temps réel.</span></li>
+                        <li><b>3</b><span data-i18n="wm.st3">Le bénéficiaire reçoit dans la devise de son pays, en USD ou en EUR.</span></li>
+                    </ol>
+                </div>
+                <h3 class="wm-list-title" data-i18n="wm.list">Les pays du réseau CashPay</h3>
+                <div class="wm-list" id="worldmap-list"></div>
+            </div>
+        </section>
+
         <section class="section " id="integration">
             <div class="container">
             <div class="section-title" data-reveal>
@@ -440,6 +474,8 @@
     <script src="js/faq-data.js?v=20261118220206"></script>
     <script src="js/layout.js?v=20261119-newsletter-feedback-v1"></script>
     <script src="js/xfer.js?v=20261118220206"></script>
+    <script src="js/worldmap-data.js?v=20261217-map" defer></script>
+    <script src="js/worldmap.js?v=20261217-map" defer></script>
     <script src="js/main.js?v=20261118220206"></script>
     <script src="js/publications.js?v=20261211-news-v1"></script>
 </body>

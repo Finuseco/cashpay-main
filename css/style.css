@@ -793,3 +793,35 @@ main { overflow-x: clip; }
 .sh-ig { background: linear-gradient(45deg, #f09433, #dc2743 55%, #bc1888); } .sh-cp { background: #7A22D4; }
 .share-toast { margin: 12px 0 0; font-size: 14px; color: #3b0d6b; font-weight: 600; word-break: break-all; }
 @media (max-width: 520px) { .share-bar .sh { flex: 1 1 calc(50% - 10px); justify-content: center; } }
+
+/* ---------- Carte du monde ---------- */
+.wm-sec { background: linear-gradient(170deg, #12061f 0%, #2a0d4a 100%); color: #fff; }
+.wm-sec .section-title h2 { color: #fff; } .wm-sec .section-title p { color: rgba(255,255,255,.78); } .wm-sec .highlight { color: #c9a2f0; } .wm-sec .tag { color: #c9a2f0; }
+.wm-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: -20px auto 26px; max-width: 760px; text-align: center; }
+.wm-stats div { padding: 14px 8px; border-radius: 18px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); }
+.wm-stats b { display: block; font-size: 30px; font-weight: 900; color: #fff; line-height: 1.1; } .wm-stats span { font-size: 13px; color: rgba(255,255,255,.7); }
+.wm-map { position: relative; border-radius: 24px; padding: 14px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+.wm-svg { width: 100%; height: auto; display: block; }
+.wm-c { fill: rgba(255,255,255,.14); stroke: rgba(18,6,31,.9); stroke-width: .5; transition: filter .15s, opacity .15s; outline: none; }
+.wm-a { stroke: #fff; stroke-width: .6; cursor: pointer; } .wm-a:hover, .wm-a:focus { filter: brightness(1.25) drop-shadow(0 0 5px rgba(255,255,255,.7)); }
+.wm-labels text { font-size: 6.4px; font-weight: 700; fill: #fff; pointer-events: none; paint-order: stroke; stroke: rgba(30,6,60,.55); stroke-width: 1.4px; }
+.wm-conts text { font-size: 15px; font-weight: 900; letter-spacing: 3px; fill: rgba(255,255,255,.4); pointer-events: none; }
+.wm-tip { position: absolute; z-index: 5; transform: translate(-50%, -118%); pointer-events: none; padding: 9px 13px; border-radius: 12px; background: #fff; color: #1c0a33; font-size: 13px; box-shadow: 0 10px 24px rgba(0,0,0,.4); white-space: nowrap; }
+.wm-tip b { display: block; font-size: 14px; } .wm-tip span { display: block; color: #59158D; font-weight: 600; }
+.wm-hint { text-align: center; color: rgba(255,255,255,.6); font-size: 13px; margin: 10px 0 40px; }
+.wm-how { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.wm-how article { padding: 22px; border-radius: 20px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.15); }
+.wm-how i { font-size: 22px; color: #c9a2f0; margin-bottom: 12px; display: block; } .wm-how h3 { font-size: 17px; margin: 0 0 8px; color: #fff; } .wm-how p { font-size: 14px; color: rgba(255,255,255,.75); margin: 0; line-height: 1.55; }
+.wm-steps { margin: 34px 0; padding: 26px; border-radius: 22px; background: linear-gradient(135deg, rgba(155,77,235,.35), rgba(122,34,212,.18)); border: 1px solid rgba(255,255,255,.2); }
+.wm-steps h3 { margin: 0 0 16px; font-size: 20px; color: #fff; }
+.wm-steps ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.wm-steps li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: rgba(255,255,255,.9); }
+.wm-steps li b { flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: #7A22D4; color: #fff; }
+.wm-list-title { font-size: 20px; margin: 10px 0 16px; color: #fff; text-align: center; }
+.wm-list { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.wm-col { padding: 16px; border-radius: 18px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); }
+.wm-col h3 { display: flex; align-items: center; gap: 8px; font-size: 15px; margin: 0 0 10px; color: #fff; }
+.wm-col h3 i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; } .wm-col h3 em { margin-left: auto; font-style: normal; color: rgba(255,255,255,.6); font-size: 13px; }
+.wm-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; } .wm-col li { font-size: 13px; color: rgba(255,255,255,.8); }
+@media (max-width: 1000px) { .wm-how { grid-template-columns: repeat(2, 1fr); } .wm-list { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .wm-stats { grid-template-columns: repeat(2, 1fr); margin-top: 0; } .wm-how, .wm-steps ol { grid-template-columns: 1fr; } .wm-list { grid-template-columns: repeat(2, 1fr); } .wm-conts text { font-size: 18px; } .wm-map { padding: 6px; } }
