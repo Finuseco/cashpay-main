@@ -56,7 +56,7 @@
         'dl.win': 'Windows Desktop', 'dl.win.d': 'JoJo AI and account management on your PC.', 'dl.exe': 'Download .EXE', 'dl.win.n': 'Stable version Windows 10/11',
         'dl.ios': 'Apple iOS', 'dl.ios.d': 'Available for iPhone and iPad.', 'dl.ios.n': 'Coming soon on the App Store',
         'wt.tag': 'Wear OS', 'wt.title': 'CashPay on your watch', 'wt.sub': 'Balance, send, receive QR, history, contacts and sound notifications right on your wrist. Light and fast violet crystal design.', 'wt.btn': 'Download the Watch APK',
-        'wt.s1': 'Android Wear OS 3 watch or newer.', 'wt.s2': 'Install via ADB or an app such as Wear Installer.', 'wt.s3': 'Allow notifications and set battery to "Unrestricted".', 'wt.note': 'The screens below are a simulation of the design.',
+        'wt.s1': 'Android Wear OS 3 watch or newer.', 'wt.s2': 'Install via ADB or an app such as Wear Installer.', 'wt.s3': 'Allow notifications and set battery to "Unrestricted".', 'wt.guide': 'Read the complete installation guide', 'wt.note': 'The screens below are a simulation of the design.',
         'dl.lite': 'Lite version', 'dl.lite.d': 'Optimised for 2G/3G connections.', 'dl.lite.b': 'APK Lite',
         'cta.title': 'A project in mind? Let’s talk.', 'cta.desc': 'Payments, cards, applications or integrations: our team answers you quickly.',
         'cta.btn': 'Contact us', 'cta.wa': 'Write on WhatsApp',

@@ -17,6 +17,7 @@
             error: 'Les publications ne sont pas disponibles pour le moment. Réessayez dans un instant.', retry: 'Réessayer',
             latestError: 'La dernière publication est momentanément indisponible. Retrouvez nos articles sur leur page dédiée.',
             'badge.news': 'Actualité',
+            'news.wt.title': 'CashPay sur votre montre : installer et utiliser l’application Wear OS', 'news.wt.excerpt': 'Solde, envoi, QR de réception et notifications au poignet : le guide complet d’installation.',
             'news.ci.title': 'CashPay All est désormais accessible en Côte d’Ivoire', 'news.ci.excerpt': 'Ouverture de compte, dépôts, retraits et transferts internationaux entre la RDC, la Côte d’Ivoire et le Cameroun.',
             'news.cm.title': 'CashPay All est désormais accessible au Cameroun', 'news.cm.excerpt': 'Envoyez et recevez de l’argent entre le Cameroun, la Côte d’Ivoire et la RDC avec un compte CashPay All.',
             read: 'Lire la suite', guideRead: 'Consulter le guide', guide: 'Guide de service',
@@ -41,6 +42,7 @@
             latestEmpty: 'Our next publications will appear here.', error: 'Publications are currently unavailable. Please try again shortly.', retry: 'Try again',
             latestError: 'The latest publication is currently unavailable. Visit the articles page to explore our publications.',
             'badge.news': 'News',
+            'news.wt.title': 'CashPay on your watch: install and use the Wear OS app', 'news.wt.excerpt': 'Balance, send, receive QR and notifications on your wrist: the complete installation guide.',
             'news.ci.title': 'CashPay All is now available in Côte d’Ivoire', 'news.ci.excerpt': 'Account opening, deposits, withdrawals and international transfers between the DRC, Côte d’Ivoire and Cameroon.',
             'news.cm.title': 'CashPay All is now available in Cameroon', 'news.cm.excerpt': 'Send and receive money between Cameroon, Côte d’Ivoire and the DRC with a CashPay All account.',
             read: 'Read more', guideRead: 'Read the guide', guide: 'Service guide',
@@ -207,6 +209,7 @@
     function guides() {
         const container = document.querySelector('[data-publication-guides]'); if (!container) return;
         [
+            { href: 'montre-cashpay.html', coverUrl: 'public/images/articles/montre-cashpay-couverture.webp', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.wt.title', excerptKey: 'news.wt.excerpt' },
             { href: 'cashpay-cote-d-ivoire.html', coverUrl: 'public/images/articles/cashpay-cote-ivoire-bienvenue.webp', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.ci.title', excerptKey: 'news.ci.excerpt' },
             { href: 'cashpay-cameroun.html', coverUrl: 'public/images/articles/cashpay-cameroun-envoie-moi.webp', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.cm.title', excerptKey: 'news.cm.excerpt' },
             { href: 'financement-pme.html', coverUrl: 'public/images/commerce.webp', titleKey: 'guide.pme.title', excerptKey: 'guide.pme.excerpt' },

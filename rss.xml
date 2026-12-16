@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>CashPay All : articles et actualités</title>
+  <link>https://cashpay-all.com/articles.html</link>
+  <atom:link href="https://cashpay-all.com/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>Actualités, guides et nouveaux services CashPay All.</description>
+  <language>fr</language>
+  <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0100</lastBuildDate>
+  <image><url>https://cashpay-all.com/public/images/logo.png</url><title>CashPay All</title><link>https://cashpay-all.com/</link></image>
+  <item>
+   <title>CashPay sur votre montre : installer et utiliser l’application Wear OS</title>
+   <link>https://cashpay-all.com/montre-cashpay.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/montre-cashpay.html</guid>
+   <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+   <description>Solde, envoi, QR de réception, historique, contacts et notifications : découvrez l’application CashPay All pour montre Wear OS et suivez le guide d’installation étape par étape.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/montre-cashpay-partage.jpg" length="79732" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/montre-cashpay-partage.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/montre-cashpay-partage.jpg"/>
+  </item>
+  <item>
+   <title>CashPay All est désormais accessible au Cameroun</title>
+   <link>https://cashpay-all.com/cashpay-cameroun.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-cameroun.html</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0100</pubDate>
+   <description>Envoyez et recevez de l’argent entre le Cameroun, la Côte d’Ivoire et la RDC avec un compte CashPay All.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/cashpay-cameroun-envoie-moi.webp" length="210842" type="image/webp"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/cashpay-cameroun-envoie-moi.webp" medium="image" type="image/webp"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/cashpay-cameroun-envoie-moi.webp"/>
+  </item>
+  <item>
+   <title>CashPay All est désormais accessible en Côte d’Ivoire</title>
+   <link>https://cashpay-all.com/cashpay-cote-d-ivoire.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-cote-d-ivoire.html</guid>
+   <pubDate>Fri, 11 Dec 2026 21:00:00 +0100</pubDate>
+   <description>Ouverture de compte, dépôts, retraits et transferts internationaux entre la RDC, la Côte d’Ivoire et le Cameroun.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/cashpay-cote-ivoire-bienvenue.webp" length="149980" type="image/webp"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/cashpay-cote-ivoire-bienvenue.webp" medium="image" type="image/webp"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/cashpay-cote-ivoire-bienvenue.webp"/>
+  </item>
+ </channel>
+</rss>
