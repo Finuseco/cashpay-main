@@ -343,6 +343,19 @@ a.info-card:hover { border-color: var(--orange); transform: translateX(6px); }
 .dl-note { font-size: 12px; color: rgba(255, 255, 255, .55); text-align: center; }
 .store-badge img { height: 44px; width: auto; }
 
+/* ---------- Montre ---------- */
+.watch-sec { background: linear-gradient(200deg, #12061f, #2a0d4a); color: #fff; padding: 90px 0; }
+.watch-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; }
+.watch-tag { display: inline-flex; gap: 8px; align-items: center; padding: 6px 14px; border-radius: 30px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); font-size: 13px; margin-bottom: 14px; }
+.watch-info h2 { color: #fff; margin-bottom: 12px; }
+.watch-info > p { color: rgba(255,255,255,.8); margin-bottom: 20px; }
+.watch-actions { max-width: 320px; }
+.watch-steps { margin: 20px 0 12px 18px; color: rgba(255,255,255,.75); font-size: 14px; display: grid; gap: 6px; }
+.watch-visual img, .watch-screens img { width: 100%; height: auto; display: block; }
+.watch-visual img { filter: drop-shadow(0 20px 40px rgba(0,0,0,.45)); }
+.watch-screens { margin-top: 40px; }
+@media (max-width: 800px) { .watch-grid { grid-template-columns: 1fr; } .watch-sec { padding: 60px 0; } }
+
 /* ---------- Footer ---------- */
 #site-footer { background: var(--navy); color: #fff; padding: 80px 0 30px; position: relative; overflow: hidden; }
 #site-footer::before { content: ''; position: absolute; width: 520px; height: 520px; right: -160px; top: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(122, 34, 212, .22), transparent 70%); }
