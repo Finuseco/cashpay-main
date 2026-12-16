@@ -781,3 +781,15 @@ main { overflow-x: clip; }
 .welcome-close:hover { background: var(--navy); color: #fff; }
 .welcome-later { margin-top: 14px; background: none; border: 0; color: #6b5a82; font: 600 13.5px 'Inter', sans-serif; cursor: pointer; text-decoration: underline; }
 
+
+/* ---------- Boutons de partage des articles ---------- */
+.share-bar { margin: 36px 0 8px; padding: 22px; border-radius: 22px; background: #f6f0ff; border: 1px solid #e6d8fb; }
+.share-title { font-size: 18px; font-weight: 800; color: #3b0d6b; margin: 0 0 14px; }
+.share-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.share-bar .sh { display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; border-radius: 40px; border: 0; color: #fff !important; font-family: inherit; font-weight: 700; font-size: 14px; line-height: 1; text-decoration: none !important; cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.share-bar .sh:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0, 0, 0, .2); }
+.share-bar .sh i { font-size: 17px; }
+.sh-wa { background: #25D366; } .sh-fb { background: #1877F2; } .sh-x { background: #111; }
+.sh-ig { background: linear-gradient(45deg, #f09433, #dc2743 55%, #bc1888); } .sh-cp { background: #7A22D4; }
+.share-toast { margin: 12px 0 0; font-size: 14px; color: #3b0d6b; font-weight: 600; word-break: break-all; }
+@media (max-width: 520px) { .share-bar .sh { flex: 1 1 calc(50% - 10px); justify-content: center; } }

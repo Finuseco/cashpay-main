@@ -50,3 +50,17 @@
 
 .article-page .a-body h3 { font-size: 18px; font-weight: 800; color: var(--sp-dark); margin: 22px 0 6px; }
 .article-page .a-body ol.a-list { list-style: none; padding: 0; }
+
+/* Téléphone à trois faces */
+.article-page .tri-wrap { display: flex; justify-content: center; margin: 10px 0 8px; }
+.article-page .tri-wrap .device { width: min(250px, 70%); margin: 0; }
+.scr.t1, .scr.t2, .scr.t3 { opacity: 0; animation: tri-swap 12s ease-in-out infinite; }
+.scr.t2 { animation-delay: 4s; } .scr.t3 { animation-delay: 8s; }
+@keyframes tri-swap { 0% { opacity: 0; } 5%, 30% { opacity: 1; } 36%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .scr.t1 { animation: none; opacity: 1; } .scr.t2, .scr.t3 { display: none; } }
+.article-page .dl-panel { display: grid; gap: 14px; margin: 18px 0; padding: 22px; border-radius: 22px; background: linear-gradient(160deg, #2a0d4a, #59158D); color: #fff; }
+.article-page .dl-panel h3 { color: #fff; margin: 0; font-size: 19px; }
+.article-page .dl-panel p { color: rgba(255,255,255,.8); margin: 0; font-size: 14px; }
+.article-page .dl-panel .a-actions { margin-top: 0; }
+.article-page .dl-panel .btn-outline { background: rgba(255,255,255,.1) !important; color: #fff !important; border: 1.5px solid rgba(255,255,255,.6) !important; }
+.article-page .dl-panel .btn-outline:hover { background: rgba(255,255,255,.22) !important; }
