@@ -112,4 +112,16 @@
   <url><loc>https://cashpay-all.com/cashpay-nouvelle-zelande.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://cashpay-all.com/cashpay-fidji.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://cashpay-all.com/cashpay-papouasie-nouvelle-guinee.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url>
+    <loc>https://cashpay-all.com/taux-de-change.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cashpay-all.com/taux-de-change-cashpay.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

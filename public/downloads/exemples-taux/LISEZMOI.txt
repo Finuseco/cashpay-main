@@ -1,0 +1,15 @@
+CashPay All : exemples pour l'API des taux de change
+====================================================
+Fichiers : rates.sh (cURL), rates.js (Node 18+), rates.py (Python 3 + requests), rates.php (PHP + cURL).
+
+Chaque script prend un code pays à 2 lettres (ex. CD, CI, FR) et affiche les taux.
+Variables d'environnement facultatives :
+  CASHPAY_RATES_URL  URL de la route de taux (par défaut : la route documentée)
+  CASHPAY_API_KEY    clé API, seulement si la route l'exige
+
+Format de réponse :
+  { "success": true, "country": "CD", "local_currency": "CDF",
+    "last_updated": "...", "rates": { "USD_CDF": ..., "CDF_USD": ... } }
+Pour convertir : montant * rates.DEVISE1_DEVISE2  (ex. 100 * rates.EUR_CDF).
+
+Documentation : https://developer.cashpay-all.com/dev/api/exchange

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taux de change en temps réel : choisissez un pays — CashPay All</title>
+    <meta name="description" content="Consultez gratuitement les taux de change CashPay en temps réel, pays par pays, avec un convertisseur et le code source pour intégrer l’API.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://cashpay-all.com/taux-de-change.html">
+    <link rel="alternate" type="application/rss+xml" title="CashPay All : articles et actualités" href="https://cashpay-all.com/rss.xml">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CashPay All">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:url" content="https://cashpay-all.com/taux-de-change.html">
+    <meta property="og:title" content="Taux de change en temps réel : choisissez un pays">
+    <meta property="og:description" content="Consultez gratuitement les taux de change CashPay en temps réel, pays par pays, avec un convertisseur et le code source pour intégrer l’API.">
+    <meta property="og:image" content="https://cashpay-all.com/public/images/articles/taux-de-change-partage.jpg">
+    <meta property="og:image:secure_url" content="https://cashpay-all.com/public/images/articles/taux-de-change-partage.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Taux de change CashPay en temps réel">
+    
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Taux de change en temps réel : choisissez un pays">
+    <meta name="twitter:description" content="Consultez gratuitement les taux de change CashPay en temps réel, pays par pays, avec un convertisseur et le code source pour intégrer l’API.">
+    <meta name="twitter:image" content="https://cashpay-all.com/public/images/articles/taux-de-change-partage.jpg">
+    <link rel="icon" type="image/png" href="public/images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css?v=20261218-map">
+    <link rel="stylesheet" href="css/salaire.css?v=20261118220206">
+    <link rel="stylesheet" href="css/articles.css?v=20261218-map">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Taux de change CashPay en temps réel", "url": "https://cashpay-all.com/taux-de-change.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "CashPay All"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://cashpay-all.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Taux de change"}]}</script>
+    <link rel="stylesheet" href="css/taux.css?v=20261218-taux">
+</head>
+<body data-page="article" class="salary-page article-page">
+    <header id="site-header"></header>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="index.html" data-i18n="nav.home">Accueil</a> / <span>Taux de change</span></div>
+                <h1>Taux de change en temps réel</h1>
+                <p>Choisissez un pays pour voir ses taux en direct et tester un montant. Gratuit, sans inscription.</p>
+            </div>
+        </section>
+        <div class="rt-wrap">
+            <div id="rates-app" aria-live="polite"></div>
+            <noscript><p>Activez JavaScript pour afficher les taux en direct.</p></noscript>
+            <section class="rt-dev" id="utiliser" data-article-body>
+                <h2>Utiliser les taux dans votre application</h2>
+                <p>Les taux CashPay sont proposés gratuitement : vous pouvez les intégrer dans votre site, votre application ou votre tableau de bord. La route est en lecture seule : elle ne reçoit aucune donnée, elle renvoie seulement les taux du pays demandé.</p>
+                <p>Pour convertir, multipliez le montant par le taux de la paire : <code>100 × rates.EUR_CDF</code> donne 100 EUR en CDF. Voici un code source de référence, à télécharger et à adapter.</p>
+                <div class="rt-links">
+                    <a class="btn btn-primary" href="https://developer.cashpay-all.com/dev/api/exchange" target="_blank" rel="noopener"><i class="fa-solid fa-book" aria-hidden="true"></i> <span>Documentation de l’API</span></a>
+                    <a class="btn btn-outline" href="https://developer.cashpay-all.com" target="_blank" rel="noopener"><i class="fa-solid fa-code" aria-hidden="true"></i> <span>Portail développeurs</span></a>
+                    <a class="btn btn-outline" href="public/downloads/exemples-taux/LISEZMOI.txt" download><i class="fa-solid fa-download" aria-hidden="true"></i> <span>Exemples (LISEZMOI)</span></a>
+                </div>
+                <div class="rt-code"><details open><summary>cURL</summary><pre><code>#!/usr/bin/env bash
+# CashPay All : taux de change en temps réel (lecture seule)
+# Usage : ./rates.sh CD        (code pays ISO à 2 lettres)
+# Documentation : https://developer.cashpay-all.com/dev/api/exchange
+BASE_URL=&quot;${CASHPAY_RATES_URL:-https://api.cashpay-all.com/api/v1/b2b/exchange/rates}&quot;
+COUNTRY=&quot;${1:-CD}&quot;
+AUTH=()
+[ -n &quot;$CASHPAY_API_KEY&quot; ] &amp;&amp; AUTH=(-H &quot;Authorization: Bearer $CASHPAY_API_KEY&quot;)   # seulement si votre route l&#x27;exige
+
+curl -sS -G &quot;$BASE_URL&quot; --data-urlencode &quot;country=$COUNTRY&quot; -H &quot;Accept: application/json&quot; &quot;${AUTH[@]}&quot;
+echo
+</code></pre></details><details><summary>JavaScript</summary><pre><code>// CashPay All : taux de change en temps réel (Node 18+ ou navigateur). Lecture seule.
+// Documentation : https://developer.cashpay-all.com/dev/api/exchange
+const BASE_URL = process.env.CASHPAY_RATES_URL || &#x27;https://api.cashpay-all.com/api/v1/b2b/exchange/rates&#x27;;
+const API_KEY = process.env.CASHPAY_API_KEY || &#x27;&#x27;; // seulement si votre route l&#x27;exige
+
+async function getRates(country) {
+  const url = `${BASE_URL}?country=${encodeURIComponent(country)}`;
+  const headers = { Accept: &#x27;application/json&#x27; };
+  if (API_KEY) headers.Authorization = `Bearer ${API_KEY}`;
+  const res = await fetch(url, { headers });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  if (!data.success || !data.rates) throw new Error(&#x27;Aucun taux pour ce pays&#x27;);
+  return data; // { country, local_currency, last_updated, rates: { USD_CDF: 2870, ... } }
+}
+
+// Convertit un montant : 100 EUR -&gt; CDF  =&gt;  100 * rates.EUR_CDF
+function convert(data, amount, from, to) {
+  const r = data.rates;
+  if (r[`${from}_${to}`] != null) return amount * r[`${from}_${to}`];
+  if (r[`${to}_${from}`]) return amount / r[`${to}_${from}`];
+  throw new Error(&#x27;Conversion indisponible&#x27;);
+}
+
+(async () =&gt; {
+  const country = process.argv[2] || &#x27;CD&#x27;;
+  const data = await getRates(country);
+  console.log(`Pays ${data.country} · devise ${data.local_currency} · mis à jour ${data.last_updated}`);
+  console.log(data.rates);
+  // Exemple : console.log(convert(data, 100, &#x27;USD&#x27;, data.local_currency));
+})().catch((e) =&gt; { console.error(e.message); process.exit(1); });
+</code></pre></details><details><summary>Python</summary><pre><code>&quot;&quot;&quot;CashPay All : taux de change en temps réel (lecture seule).
+Usage : python rates.py CD
+Documentation : https://developer.cashpay-all.com/dev/api/exchange
+&quot;&quot;&quot;
+import os
+import sys
+import requests
+
+BASE_URL = os.environ.get(&quot;CASHPAY_RATES_URL&quot;, &quot;https://api.cashpay-all.com/api/v1/b2b/exchange/rates&quot;)
+API_KEY = os.environ.get(&quot;CASHPAY_API_KEY&quot;, &quot;&quot;)  # seulement si votre route l&#x27;exige
+
+
+def get_rates(country: str) -&gt; dict:
+    headers = {&quot;Accept&quot;: &quot;application/json&quot;}
+    if API_KEY:
+        headers[&quot;Authorization&quot;] = f&quot;Bearer {API_KEY}&quot;
+    r = requests.get(BASE_URL, params={&quot;country&quot;: country}, headers=headers, timeout=10)
+    r.raise_for_status()
+    data = r.json()
+    if not data.get(&quot;success&quot;) or not data.get(&quot;rates&quot;):
+        raise ValueError(&quot;Aucun taux pour ce pays&quot;)
+    return data
+
+
+def convert(data: dict, amount: float, src: str, dst: str) -&gt; float:
+    rates = data[&quot;rates&quot;]
+    if f&quot;{src}_{dst}&quot; in rates:
+        return amount * rates[f&quot;{src}_{dst}&quot;]
+    if f&quot;{dst}_{src}&quot; in rates:
+        return amount / rates[f&quot;{dst}_{src}&quot;]
+    raise ValueError(&quot;Conversion indisponible&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    code = sys.argv[1] if len(sys.argv) &gt; 1 else &quot;CD&quot;
+    d = get_rates(code)
+    print(d[&quot;country&quot;], d[&quot;local_currency&quot;], d[&quot;last_updated&quot;])
+    print(d[&quot;rates&quot;])
+</code></pre></details><details><summary>PHP</summary><pre><code>&lt;?php
+// CashPay All : taux de change en temps réel (lecture seule).
+// Usage : php rates.php CD
+// Documentation : https://developer.cashpay-all.com/dev/api/exchange
+$base    = getenv(&#x27;CASHPAY_RATES_URL&#x27;) ?: &#x27;https://api.cashpay-all.com/api/v1/b2b/exchange/rates&#x27;;
+$apiKey  = getenv(&#x27;CASHPAY_API_KEY&#x27;) ?: &#x27;&#x27;;   // seulement si votre route l&#x27;exige
+$country = $argv[1] ?? &#x27;CD&#x27;;
+
+$headers = [&#x27;Accept: application/json&#x27;];
+if ($apiKey !== &#x27;&#x27;) { $headers[] = &#x27;Authorization: Bearer &#x27; . $apiKey; }
+
+$ch = curl_init($base . &#x27;?&#x27; . http_build_query([&#x27;country&#x27; =&gt; $country]));
+curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER =&gt; true, CURLOPT_HTTPHEADER =&gt; $headers, CURLOPT_TIMEOUT =&gt; 10]);
+$body = curl_exec($ch);
+$code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+curl_close($ch);
+
+if ($body === false || $code !== 200) { fwrite(STDERR, &quot;Erreur HTTP $code\n&quot;); exit(1); }
+$data = json_decode($body, true);
+if (empty($data[&#x27;success&#x27;]) || empty($data[&#x27;rates&#x27;])) { fwrite(STDERR, &quot;Aucun taux pour ce pays\n&quot;); exit(1); }
+
+echo &quot;{$data[&#x27;country&#x27;]} {$data[&#x27;local_currency&#x27;]} {$data[&#x27;last_updated&#x27;]}\n&quot;;
+print_r($data[&#x27;rates&#x27;]);
+</code></pre></details></div>
+                <p style="margin-top:12px">Fichiers à télécharger : <a href="public/downloads/exemples-taux/rates.sh" download>rates.sh</a> · <a href="public/downloads/exemples-taux/rates.js" download>rates.js</a> · <a href="public/downloads/exemples-taux/rates.py" download>rates.py</a> · <a href="public/downloads/exemples-taux/rates.php" download>rates.php</a></p>
+                <p>Pour comprendre comment lire un taux avant un transfert, lisez notre article : <a href="taux-de-change-cashpay.html">Taux de change CashPay en temps réel</a>.</p>
+            </section>
+        </div>
+    </main>
+    <footer id="site-footer"></footer>
+    <script src="js/i18n.js?v=20261118220206"></script>
+    <script src="js/layout.js?v=20261119-newsletter-feedback-v1"></script>
+    <script src="js/main.js?v=20261118220206"></script>
+    <script src="js/rates-config.js?v=20261218-taux"></script>
+    <script src="js/rates-countries.js?v=20261218-taux"></script>
+    <script src="js/rates.js?v=20261218-taux"></script>
+    <script src="js/share.js?v=20261216-share"></script>
+</body>
+</html>
