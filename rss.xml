@@ -6,8 +6,388 @@
   <atom:link href="https://cashpay-all.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Actualités, guides et nouveaux services CashPay All.</description>
   <language>fr</language>
-  <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0100</lastBuildDate>
   <image><url>https://cashpay-all.com/public/images/logo.png</url><title>CashPay All</title><link>https://cashpay-all.com/</link></image>
+  <item>
+   <title>CashPay en Afrique : la carte des pays disponibles et les guides par pays</title>
+   <link>https://cashpay-all.com/cashpay-afrique.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-afrique.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>Carte de l’Afrique des pays où CashPay est disponible : choisissez un pays pour lire son guide (devise, indicatif, envoi, réception, ouverture de compte).</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/afrique.jpg" length="59824" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/afrique.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/afrique.jpg"/>
+  </item>
+  <item>
+   <title>Réseau mondial CashPay : 95 pays, 5 continents, 142 devises (comprendre la carte)</title>
+   <link>https://cashpay-all.com/reseau-mondial-cashpay.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/reseau-mondial-cashpay.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>Comment lire la carte du réseau CashPay : un réseau indépendant dans 95 pays, fidèle aux normes de chaque pays, avec 142 devises nationales plus le dollar et l’euro.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/reseau-mondial-partage.jpg" length="72729" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/reseau-mondial-partage.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/reseau-mondial-partage.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en RD Congo : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-rd-congo.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-rd-congo.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en RD Congo : devise franc congolais, code CDF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/rd-congo.jpg" length="65925" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/rd-congo.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/rd-congo.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Congo-Brazzaville : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-congo-brazzaville.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-congo-brazzaville.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Congo-Brazzaville : devise franc CFA (BEAC), code XAF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/congo-brazzaville.jpg" length="68088" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/congo-brazzaville.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/congo-brazzaville.jpg"/>
+  </item>
+  <item>
+   <title>CashPay à Madagascar : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-madagascar.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-madagascar.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay à Madagascar : devise ariary malgache, code MGA, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/madagascar.jpg" length="64462" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/madagascar.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/madagascar.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Sénégal : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-senegal.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-senegal.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Sénégal : devise franc CFA (BCEAO), code XOF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/senegal.jpg" length="61877" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/senegal.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/senegal.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Mali : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-mali.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-mali.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Mali : devise franc CFA (BCEAO), code XOF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/mali.jpg" length="59129" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/mali.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/mali.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Burkina Faso : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-burkina-faso.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-burkina-faso.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Burkina Faso : devise franc CFA (BCEAO), code XOF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/burkina-faso.jpg" length="63739" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/burkina-faso.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/burkina-faso.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Bénin : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-benin.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-benin.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Bénin : devise franc CFA (BCEAO), code XOF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/benin.jpg" length="59661" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/benin.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/benin.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Togo : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-togo.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-togo.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Togo : devise franc CFA (BCEAO), code XOF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/togo.jpg" length="59035" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/togo.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/togo.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Niger : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-niger.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-niger.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Niger : devise franc CFA (BCEAO), code XOF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/niger.jpg" length="60270" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/niger.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/niger.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Gabon : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-gabon.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-gabon.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Gabon : devise franc CFA (BEAC), code XAF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/gabon.jpg" length="60844" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/gabon.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/gabon.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Guinée équatoriale : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-guinee-equatoriale.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-guinee-equatoriale.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Guinée équatoriale : devise franc CFA (BEAC), code XAF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/guinee-equatoriale.jpg" length="68818" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/guinee-equatoriale.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/guinee-equatoriale.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Tchad : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-tchad.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-tchad.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Tchad : devise franc CFA (BEAC), code XAF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/tchad.jpg" length="60162" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/tchad.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/tchad.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Centrafrique : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-centrafrique.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-centrafrique.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Centrafrique : devise franc CFA (BEAC), code XAF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/centrafrique.jpg" length="65640" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/centrafrique.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/centrafrique.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Burundi : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-burundi.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-burundi.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Burundi : devise franc burundais, code BIF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/burundi.jpg" length="60646" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/burundi.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/burundi.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Rwanda : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-rwanda.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-rwanda.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Rwanda : devise franc rwandais, code RWF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/rwanda.jpg" length="61215" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/rwanda.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/rwanda.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Ouganda : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-ouganda.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-ouganda.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Ouganda : devise shilling ougandais, code UGX, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/ouganda.jpg" length="62286" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/ouganda.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/ouganda.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Kenya : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-kenya.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-kenya.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Kenya : devise shilling kényan, code KES, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/kenya.jpg" length="60438" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/kenya.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/kenya.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Tanzanie : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-tanzanie.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-tanzanie.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Tanzanie : devise shilling tanzanien, code TZS, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/tanzanie.jpg" length="61862" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/tanzanie.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/tanzanie.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Zambie : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-zambie.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-zambie.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Zambie : devise kwacha zambien, code ZMW, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/zambie.jpg" length="61380" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/zambie.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/zambie.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Zimbabwe : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-zimbabwe.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-zimbabwe.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Zimbabwe : devise dollar zimbabwéen, code ZWL, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/zimbabwe.jpg" length="63057" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/zimbabwe.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/zimbabwe.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Angola : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-angola.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-angola.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Angola : devise kwanza angolais, code AOA, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/angola.jpg" length="61631" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/angola.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/angola.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Mozambique : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-mozambique.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-mozambique.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Mozambique : devise metical mozambicain, code MZN, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/mozambique.jpg" length="64831" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/mozambique.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/mozambique.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Afrique du Sud : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-afrique-du-sud.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-afrique-du-sud.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Afrique du Sud : devise rand sud-africain, code ZAR, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/afrique-du-sud.jpg" length="66579" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/afrique-du-sud.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/afrique-du-sud.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Namibie : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-namibie.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-namibie.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Namibie : devise dollar namibien, code NAD, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/namibie.jpg" length="62318" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/namibie.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/namibie.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Botswana : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-botswana.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-botswana.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Botswana : devise pula botswanais, code BWP, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/botswana.jpg" length="62800" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/botswana.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/botswana.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Malawi : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-malawi.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-malawi.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Malawi : devise kwacha malawien, code MWK, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/malawi.jpg" length="60884" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/malawi.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/malawi.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Éthiopie : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-ethiopie.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-ethiopie.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Éthiopie : devise birr éthiopien, code ETB, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/ethiopie.jpg" length="62057" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/ethiopie.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/ethiopie.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Ghana : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-ghana.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-ghana.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Ghana : devise cedi ghanéen, code GHS, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/ghana.jpg" length="60548" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/ghana.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/ghana.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Nigeria : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-nigeria.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-nigeria.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Nigeria : devise naira nigérian, code NGN, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/nigeria.jpg" length="61733" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/nigeria.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/nigeria.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Guinée : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-guinee.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-guinee.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Guinée : devise franc guinéen, code GNF, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/guinee.jpg" length="61146" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/guinee.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/guinee.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Maroc : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-maroc.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-maroc.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Maroc : devise dirham marocain, code MAD, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/maroc.jpg" length="60387" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/maroc.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/maroc.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Algérie : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-algerie.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-algerie.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Algérie : devise dinar algérien, code DZD, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/algerie.jpg" length="62285" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/algerie.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/algerie.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Tunisie : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-tunisie.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-tunisie.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Tunisie : devise dinar tunisien, code TND, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/tunisie.jpg" length="61339" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/tunisie.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/tunisie.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Égypte : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-egypte.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-egypte.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Égypte : devise livre égyptienne, code EGP, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/egypte.jpg" length="61249" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/egypte.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/egypte.jpg"/>
+  </item>
+  <item>
+   <title>CashPay au Liberia : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-liberia.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-liberia.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay au Liberia : devise dollar libérien, code LRD, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/liberia.jpg" length="60241" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/liberia.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/liberia.jpg"/>
+  </item>
+  <item>
+   <title>CashPay en Sierra Leone : envoyer et recevoir de l’argent</title>
+   <link>https://cashpay-all.com/cashpay-sierra-leone.html</link>
+   <guid isPermaLink="true">https://cashpay-all.com/cashpay-sierra-leone.html</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+   <description>CashPay en Sierra Leone : devise leone sierra-léonais, code SLL, dollar (USD) et euro (EUR) sur un même compte. Comment envoyer, recevoir de l’argent et ouvrir votre compte.</description>
+   <enclosure url="https://cashpay-all.com/public/images/articles/pays/sierra-leone.jpg" length="63196" type="image/jpeg"/>
+   <media:content url="https://cashpay-all.com/public/images/articles/pays/sierra-leone.jpg" medium="image" type="image/jpeg"/>
+   <media:thumbnail url="https://cashpay-all.com/public/images/articles/pays/sierra-leone.jpg"/>
+  </item>
   <item>
    <title>Télécharger CashPay et créer un compte : le guide complet sur Android</title>
    <link>https://cashpay-all.com/telecharger-application-cashpay.html</link>

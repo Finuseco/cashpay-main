@@ -817,11 +817,16 @@ main { overflow-x: clip; }
 .wm-steps ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .wm-steps li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: rgba(255,255,255,.9); }
 .wm-steps li b { flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: #7A22D4; color: #fff; }
-.wm-list-title { font-size: 20px; margin: 10px 0 16px; color: #fff; text-align: center; }
-.wm-list { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
-.wm-col { padding: 16px; border-radius: 18px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); }
-.wm-col h3 { display: flex; align-items: center; gap: 8px; font-size: 15px; margin: 0 0 10px; color: #fff; }
-.wm-col h3 i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; } .wm-col h3 em { margin-left: auto; font-style: normal; color: rgba(255,255,255,.6); font-size: 13px; }
-.wm-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; } .wm-col li { font-size: 13px; color: rgba(255,255,255,.8); }
-@media (max-width: 1000px) { .wm-how { grid-template-columns: repeat(2, 1fr); } .wm-list { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 640px) { .wm-stats { grid-template-columns: repeat(2, 1fr); margin-top: 0; } .wm-how, .wm-steps ol { grid-template-columns: 1fr; } .wm-list { grid-template-columns: repeat(2, 1fr); } .wm-conts text { font-size: 18px; } .wm-map { padding: 6px; } }
+.wm-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 30px; }
+.wm-cta .btn-outline-light { border: 1.5px solid rgba(255,255,255,.6); color: #fff; background: rgba(255,255,255,.08); }
+@media (max-width: 1000px) { .wm-how { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .wm-stats { grid-template-columns: repeat(2, 1fr); margin-top: 0; } .wm-how, .wm-steps ol { grid-template-columns: 1fr; } .wm-conts text { font-size: 18px; } .wm-map { padding: 6px; } }
+
+/* Carte de l'Afrique + fiches pays */
+.afr-map .wm-svg { max-height: 640px; margin: 0 auto; }
+.afr-labels text { font-size: 3.3px; font-weight: 800; fill: #fff; pointer-events: none; paint-order: stroke; stroke: rgba(30,6,60,.7); stroke-width: .7px; }
+.afr-labels text.afr-out { font-size: 3.1px; }
+.afr-ln { stroke: rgba(255,255,255,.75); stroke-width: .25px; } .afr-dot { fill: #fff; }
+.afr-tip { white-space: normal; width: 250px; } .afr-tip em { display: block; margin-top: 4px; font-style: normal; font-weight: 800; color: #7A22D4; }
+.afr-hint { margin-bottom: 20px; }
+.article-page .wm-hint { color: #6b5a85; }

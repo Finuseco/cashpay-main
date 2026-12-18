@@ -89,16 +89,7 @@
     });
     g.addEventListener('focusout', function () { tip.hidden = true; });
 
-    // liste des pays par continent
-    var list = document.getElementById('worldmap-list');
-    function renderList() {
-        if (!list) return;
-        list.innerHTML = Object.keys(CONT).map(function (k) {
-            var cs = byCont[k].map(function (c) { return { c: c, n: name(c) }; }).sort(function (a, b) { return a.n.localeCompare(b.n, en() ? 'en' : 'fr'); });
-            return '<div class="wm-col"><h3><i style="background:' + CONT[k].color + '"></i>' + CONT[k][en() ? 'en' : 'fr'] +
-                ' <em>' + cs.length + '</em></h3><ul>' + cs.map(function (x) { return '<li>' + x.n + '</li>'; }).join('') + '</ul></div>';
-        }).join('');
-    }
+    function renderList() {}
     function refresh() {
         fit();
         conts.querySelectorAll('text').forEach(function (t) { t.textContent = CONT[t.getAttribute('data-k')][en() ? 'en' : 'fr'].toUpperCase(); });

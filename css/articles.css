@@ -64,3 +64,13 @@
 .article-page .dl-panel .a-actions { margin-top: 0; }
 .article-page .dl-panel .btn-outline { background: rgba(255,255,255,.1) !important; color: #fff !important; border: 1.5px solid rgba(255,255,255,.6) !important; }
 .article-page .dl-panel .btn-outline:hover { background: rgba(255,255,255,.22) !important; }
+
+/* Fiches pays */
+.article-page .fiche { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: 15px; }
+.article-page .fiche th, .article-page .fiche td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #e9ddf7; }
+.article-page .fiche th { width: 38%; color: #59158D; font-weight: 700; background: #f7f1ff; }
+.article-page .pc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; margin: 12px 0 8px; }
+.article-page .pc { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 16px; background: #f7f1ff; border: 1px solid #e6d8fb; text-decoration: none !important; transition: transform .2s, box-shadow .2s; }
+.article-page .pc:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(89,21,141,.18); }
+.article-page .pc-t { font-weight: 800; color: #3b0d6b; } .article-page .pc-d { font-size: 13px; color: #5b4b73; line-height: 1.4; } .article-page .pc-c { font-size: 12px; font-weight: 700; color: #7A22D4; }
+.article-page .wm-map { background: linear-gradient(170deg, #12061f, #2a0d4a); }
