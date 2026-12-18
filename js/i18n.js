@@ -225,7 +225,7 @@
         'wm.c2.t': 'Faithful to each country’s rules', 'wm.c2.d': 'The network follows the logic and rules of each country and respects its economy. CashPay never operates outside the local framework.',
         'wm.c3.t': 'A local authorization per country', 'wm.c3.d': 'In each of the 95 countries, CashPay complies with the corresponding local authorization, at the international level.',
         'wm.c4.t': '142 currencies, not 95', 'wm.c4.d': 'Each country has its national currency, in addition to the US dollar (USD) and the euro (EUR). The number of currencies is not the number of countries: some are shared by several countries (euro, CFA franc). In total, CashPay covers 142 national currencies.',
-        'wm.how': 'How it works', 'wm.st1': 'You send in your own currency, from your country.', 'wm.st2': 'CashPay converts at the market rate, in real time.', 'wm.st3': 'The recipient receives in their country’s currency, in USD or in EUR.', 'wm.btn1': 'Understand the map', 'wm.btn2': 'Explore Africa, country by country',
+        'wm.how': 'How it works', 'wm.st1': 'You send in your own currency, from your country.', 'wm.st2': 'CashPay converts at the market rate, in real time.', 'wm.st3': 'The recipient receives in their country’s currency, in USD or in EUR.', 'wm.btn1': 'Understand the map', 'wm.btn2': 'Explore countries by continent',
         'xf.note': 'Tap “Send Transfer” on the left phone, or start the demo. Illustrative example with fictional amounts.',
         'xf.hint': 'Tap “Send”', 'xf.kin': 'Kinshasa, DR Congo', 'xf.par': 'Paris, France',
         'xf.sent': 'Sent', 'xf.recv': 'Received', 'xf.rate': 'Real-time rate',

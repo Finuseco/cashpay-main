@@ -822,11 +822,15 @@ main { overflow-x: clip; }
 @media (max-width: 1000px) { .wm-how { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .wm-stats { grid-template-columns: repeat(2, 1fr); margin-top: 0; } .wm-how, .wm-steps ol { grid-template-columns: 1fr; } .wm-conts text { font-size: 18px; } .wm-map { padding: 6px; } }
 
-/* Carte de l'Afrique + fiches pays */
+/* Carte d'un continent + fiches pays */
 .afr-map .wm-svg { max-height: 640px; margin: 0 auto; }
-.afr-labels text { font-size: 3.3px; font-weight: 800; fill: #fff; pointer-events: none; paint-order: stroke; stroke: rgba(30,6,60,.7); stroke-width: .7px; }
-.afr-labels text.afr-out { font-size: 3.1px; }
-.afr-ln { stroke: rgba(255,255,255,.75); stroke-width: .25px; } .afr-dot { fill: #fff; }
+.cm-svg .wm-c { stroke-width: calc(.5px * var(--u, 1)); } .cm-svg .wm-a { stroke-width: calc(.6px * var(--u, 1)); }
+.afr-labels text { font-size: calc(3.3px * var(--u, 1)); font-weight: 800; fill: #fff; pointer-events: none; paint-order: stroke; stroke: rgba(30,6,60,.7); stroke-width: calc(.7px * var(--u, 1)); }
+.afr-labels text.afr-out { font-size: calc(3.3px * var(--u, 1)); }
+.afr-ln { stroke: rgba(255,255,255,.75); stroke-width: calc(.25px * var(--u, 1)); } .afr-dot { fill: #fff; }
 .afr-tip { white-space: normal; width: 250px; } .afr-tip em { display: block; margin-top: 4px; font-style: normal; font-weight: 800; color: #7A22D4; }
 .afr-hint { margin-bottom: 20px; }
 .article-page .wm-hint { color: #6b5a85; }
+.cont-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.cont-nav a { padding: 8px 16px; border-radius: 30px; background: #f1e8ff; color: #59158D; font-weight: 700; font-size: 14px; text-decoration: none !important; border: 1px solid #e0d0f7; }
+.cont-nav a.on, .cont-nav a:hover { background: #7A22D4; color: #fff; }

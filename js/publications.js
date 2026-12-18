@@ -18,7 +18,7 @@
             latestError: 'La dernière publication est momentanément indisponible. Retrouvez nos articles sur leur page dédiée.',
             'badge.news': 'Actualité',
             'news.rm.title': 'Réseau mondial CashPay : 95 pays, 5 continents, 142 devises', 'news.rm.excerpt': 'Comprendre la carte : un réseau indépendant, fidèle aux normes de chaque pays.',
-            'news.af.title': 'CashPay en Afrique : la carte des pays et les guides par pays', 'news.af.excerpt': 'Choisissez un pays sur la carte pour lire son guide.',
+            'news.af.title': 'CashPay en Afrique : la carte des pays et les guides par pays', 'news.af.excerpt': 'Choisissez un pays sur la carte pour lire son guide.', 'news.eu.title': 'CashPay en Europe : la carte des pays et les guides par pays', 'news.eu.excerpt': 'Choisissez un pays sur la carte pour lire son guide et ses devises.', 'news.am.title': 'CashPay en Amérique : la carte des pays et les guides par pays', 'news.am.excerpt': 'Choisissez un pays sur la carte pour lire son guide et ses devises.', 'news.as.title': 'CashPay en Asie : la carte des pays et les guides par pays', 'news.as.excerpt': 'Choisissez un pays sur la carte pour lire son guide et ses devises.', 'news.oc.title': 'CashPay en Océanie : la carte des pays et les guides par pays', 'news.oc.excerpt': 'Choisissez un pays sur la carte pour lire son guide et ses devises.',
             'news.ap.title': 'Télécharger CashPay et créer un compte : le guide complet sur Android', 'news.ap.excerpt': 'Installation de l’APK, inscription pas à pas (numéro, code OTP, PIN) et première connexion.',
             'news.wt.title': 'CashPay sur votre montre : installer et utiliser l’application Wear OS', 'news.wt.excerpt': 'Solde, envoi, QR de réception et notifications au poignet : le guide complet d’installation.',
             'news.ci.title': 'CashPay All est désormais accessible en Côte d’Ivoire', 'news.ci.excerpt': 'Ouverture de compte, dépôts, retraits et transferts internationaux entre la RDC, la Côte d’Ivoire et le Cameroun.',
@@ -46,7 +46,7 @@
             latestError: 'The latest publication is currently unavailable. Visit the articles page to explore our publications.',
             'badge.news': 'News',
             'news.rm.title': 'CashPay worldwide network: 95 countries, 5 continents, 142 currencies', 'news.rm.excerpt': 'Understand the map: an independent network that follows each country’s rules.',
-            'news.af.title': 'CashPay in Africa: the country map and guides', 'news.af.excerpt': 'Pick a country on the map to read its guide.',
+            'news.af.title': 'CashPay in Africa: the country map and guides', 'news.af.excerpt': 'Pick a country on the map to read its guide.', 'news.eu.title': 'CashPay in Europe: the country map and guides', 'news.eu.excerpt': 'Pick a country on the map to read its guide and currencies.', 'news.am.title': 'CashPay in the Americas: the country map and guides', 'news.am.excerpt': 'Pick a country on the map to read its guide and currencies.', 'news.as.title': 'CashPay in Asia: the country map and guides', 'news.as.excerpt': 'Pick a country on the map to read its guide and currencies.', 'news.oc.title': 'CashPay in Oceania: the country map and guides', 'news.oc.excerpt': 'Pick a country on the map to read its guide and currencies.',
             'news.ap.title': 'Download CashPay and create an account: the complete Android guide', 'news.ap.excerpt': 'APK installation, step-by-step sign-up (number, OTP code, PIN) and first sign-in.',
             'news.wt.title': 'CashPay on your watch: install and use the Wear OS app', 'news.wt.excerpt': 'Balance, send, receive QR and notifications on your wrist: the complete installation guide.',
             'news.ci.title': 'CashPay All is now available in Côte d’Ivoire', 'news.ci.excerpt': 'Account opening, deposits, withdrawals and international transfers between the DRC, Côte d’Ivoire and Cameroon.',
@@ -216,6 +216,10 @@
         const container = document.querySelector('[data-publication-guides]'); if (!container) return;
         [
             { href: 'cashpay-afrique.html', coverUrl: 'public/images/articles/pays/afrique.jpg', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.af.title', excerptKey: 'news.af.excerpt' },
+            { href: 'cashpay-europe.html', coverUrl: 'public/images/articles/pays/europe.jpg', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.eu.title', excerptKey: 'news.eu.excerpt' },
+            { href: 'cashpay-ameriques.html', coverUrl: 'public/images/articles/pays/ameriques.jpg', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.am.title', excerptKey: 'news.am.excerpt' },
+            { href: 'cashpay-asie.html', coverUrl: 'public/images/articles/pays/asie.jpg', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.as.title', excerptKey: 'news.as.excerpt' },
+            { href: 'cashpay-oceanie.html', coverUrl: 'public/images/articles/pays/oceanie.jpg', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.oc.title', excerptKey: 'news.oc.excerpt' },
             { href: 'reseau-mondial-cashpay.html', coverUrl: 'public/images/articles/reseau-mondial-partage.jpg', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.rm.title', excerptKey: 'news.rm.excerpt' },
             { href: 'telecharger-application-cashpay.html', coverUrl: 'public/images/articles/application-cashpay-couverture.webp', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.ap.title', excerptKey: 'news.ap.excerpt' },
             { href: 'montre-cashpay.html', coverUrl: 'public/images/articles/montre-cashpay-couverture.webp', badgeKey: 'badge.news', readKey: 'read', titleKey: 'news.wt.title', excerptKey: 'news.wt.excerpt' },
